@@ -1,0 +1,11 @@
+{
+  "name": "greet",
+  "version": "1.0.0",
+  "description": "A function that greets",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm test"
+  },
+  "author": "David",
+  "license": "ISC"
+}
