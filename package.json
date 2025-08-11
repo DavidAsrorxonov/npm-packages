@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "A function that greets",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "npm test"
   },
